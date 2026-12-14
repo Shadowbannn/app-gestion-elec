@@ -14,12 +14,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "A pie de obra | Mis obras",
+  title: "Gestion de obras y planos",
   description: "Organiza tus trabajos, clientes y planos desde cualquier lugar.",
   manifest: "/manifest.webmanifest",
   appleWebApp: {
     capable: true,
-    title: "A pie de obra",
+    title: "Gestion de obras y planos",
     statusBarStyle: "default",
   },
   icons: {
