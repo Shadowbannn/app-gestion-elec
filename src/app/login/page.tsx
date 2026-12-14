@@ -43,11 +43,6 @@ export default function LoginPage() {
             </div>
             <ThemeToggle />
           </div>
-          <p className="mt-6 text-[11px] font-bold uppercase tracking-[0.17em] text-[var(--app-accent-on-contrast)]">
-            A pie de obra
-          </p>
-          <h1 className="mt-1 text-[28px] font-extrabold tracking-tight">Qué bueno verte.</h1>
-          <p className="mt-1 text-sm text-[var(--app-text-on-contrast)]">Entra para revisar tus trabajos y planos.</p>
         </div>
 
         <form onSubmit={handleLogin} className="space-y-5 px-6 py-7 sm:px-8">
