@@ -1,0 +1,17 @@
+{
+  "name": "A pie de obra",
+  "short_name": "A pie de obra",
+  "description": "Gestión de obras eléctricas desde el teléfono.",
+  "start_url": "/obras",
+  "display": "standalone",
+  "background_color": "#f4f1eb",
+  "theme_color": "#ef592d",
+  "icons": [
+    {
+      "src": "/offline-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
