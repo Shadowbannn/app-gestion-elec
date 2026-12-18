@@ -1,11 +1,11 @@
 {
-  "name": "A pie de obra",
-  "short_name": "A pie de obra",
-  "description": "Gestión de obras eléctricas desde el teléfono.",
-  "start_url": "/obras",
+  "name": "Nexo",
+  "short_name": "Nexo",
+  "description": "Gestión documental en la nube.",
+  "start_url": "/",
   "display": "standalone",
-  "background_color": "#f4f1eb",
-  "theme_color": "#ef592d",
+  "background_color": "#f5f7fb",
+  "theme_color": "#102342",
   "icons": [
     {
       "src": "/offline-icon.svg",

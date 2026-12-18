@@ -1,4 +1,4 @@
-const CACHE_NAME = 'a-pie-de-obra-shell-v1'
+const CACHE_NAME = 'nexo-shell-v1'
 const SHELL_FILES = ['/offline.html', '/manifest.webmanifest', '/offline-icon.svg']
 
 self.addEventListener('install', (event) => {
@@ -13,7 +13,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
       .then((keys) => Promise.all(
-        keys.filter((key) => key.startsWith('a-pie-de-obra-shell-') && key !== CACHE_NAME)
+        keys.filter((key) => (key.startsWith('nexo-shell-') || key.startsWith('a-pie-de-obra-shell-')) && key !== CACHE_NAME)
           .map((key) => caches.delete(key))
       ))
       .then(() => self.clients.claim())

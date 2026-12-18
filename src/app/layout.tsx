@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import AppShell from "@/components/AppShell";
+import OfflineSupport from "@/components/OfflineSupport";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -14,12 +14,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Gestion de obras y planos",
-  description: "Organiza tus trabajos, clientes y planos desde cualquier lugar.",
+  title: "Nexo · Gestión documental",
+  description: "Archivos y documentos en la nube.",
   manifest: "/manifest.webmanifest",
   appleWebApp: {
     capable: true,
-    title: "Gestion de obras y planos",
+    title: "Nexo · Gestión documental",
     statusBarStyle: "default",
   },
   icons: {
@@ -35,7 +35,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <AppShell>{children}</AppShell>
+        <OfflineSupport />{children}
       </body>
     </html>
   );

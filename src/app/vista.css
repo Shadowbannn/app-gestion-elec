@@ -1,0 +1,13 @@
+.vault .file .badge{position:relative;overflow:hidden;width:48px;height:48px}
+.vault .thumb{position:absolute;inset:0}
+.vault .thumb img{object-fit:cover;background:white}
+.vault .file:hover .thumb img{transform:scale(1.06)}
+.vault dialog.visor{width:min(1040px,95vw);padding:0;overflow:hidden}
+.vault .visor::backdrop{background:#08162ed9}
+.vault .visorBar{display:flex;align-items:center;gap:6px;padding:10px 14px 10px 20px}
+.vault .visorBar b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-right:auto}
+.vault .contenido{position:relative;display:grid;place-items:center;height:min(76dvh,800px);background:#101b30}
+.vault .contenido :is(video,object,img){width:100%;height:100%;object-fit:contain;min-height:0}
+.vault .contenido p{color:white;background:transparent;padding:20px;text-align:center}
+body:has(.visor[open]){overflow:hidden}
+@media(max-width:760px){.vault .file .badge{width:40px;height:40px}}
